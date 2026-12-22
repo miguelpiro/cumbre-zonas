@@ -1,0 +1,159 @@
+{
+ "formato": 1,
+ "zonas": [
+  {
+   "id": "montana-cantabrica",
+   "titulo": "Montaña Leonesa, Picos de Europa y Montaña Palentina",
+   "version": "2026-12-21",
+   "bbox": {
+    "sur": 42.55,
+    "oeste": -6.5,
+    "norte": 43.5,
+    "este": -4.0
+   },
+   "bytes": 15337980,
+   "cimas": 3127,
+   "rutas": 385
+  },
+  {
+   "id": "sistema-central",
+   "titulo": "Sistema Central: Gredos, Guadarrama, Béjar y Gata",
+   "version": "2026-12-21",
+   "bbox": {
+    "sur": 40.0,
+    "oeste": -6.6,
+    "norte": 41.35,
+    "este": -3.3
+   },
+   "bytes": 7839016,
+   "cimas": 1474,
+   "rutas": 428
+  },
+  {
+   "id": "pirineo-occidental-central",
+   "titulo": "Pirineo occidental y central: de Navarra a la Val d'Aran",
+   "version": "2026-12-21",
+   "bbox": {
+    "sur": 42.15,
+    "oeste": -2.3,
+    "norte": 43.15,
+    "este": 0.85
+   },
+   "bytes": 33041826,
+   "cimas": 6475,
+   "rutas": 622
+  },
+  {
+   "id": "pirineo-oriental",
+   "titulo": "Pirineo oriental y Prepirineo catalán",
+   "version": "2026-12-21",
+   "bbox": {
+    "sur": 41.6,
+    "oeste": 0.7,
+    "norte": 42.8,
+    "este": 3.35
+   },
+   "bytes": 32143504,
+   "cimas": 6076,
+   "rutas": 1037
+  },
+  {
+   "id": "iberico-norte",
+   "titulo": "Sistema Ibérico norte: Urbión, Demanda, Cebollera y Moncayo",
+   "version": "2026-12-21",
+   "bbox": {
+    "sur": 41.5,
+    "oeste": -3.5,
+    "norte": 42.4,
+    "este": -1.4
+   },
+   "bytes": 7614960,
+   "cimas": 1555,
+   "rutas": 145
+  },
+  {
+   "id": "iberico-sur",
+   "titulo": "Sistema Ibérico sur: Albarracín, Gúdar, Javalambre y Cuenca",
+   "version": "2026-12-21",
+   "bbox": {
+    "sur": 39.8,
+    "oeste": -2.4,
+    "norte": 41.0,
+    "este": -0.2
+   },
+   "bytes": 15433893,
+   "cimas": 2586,
+   "rutas": 295
+  },
+  {
+   "id": "beticas-oeste",
+   "titulo": "Béticas occidentales: Ronda, Grazalema y Sierra de las Nieves",
+   "version": "2026-12-21",
+   "bbox": {
+    "sur": 36.0,
+    "oeste": -5.8,
+    "norte": 37.2,
+    "este": -4.0
+   },
+   "bytes": 4427517,
+   "cimas": 715,
+   "rutas": 371
+  },
+  {
+   "id": "sierra-nevada-beticas-este",
+   "titulo": "Sierra Nevada, Alpujarras, Cazorla y Segura",
+   "version": "2026-12-21",
+   "bbox": {
+    "sur": 36.7,
+    "oeste": -4.0,
+    "norte": 38.4,
+    "este": -1.9
+   },
+   "bytes": 20182178,
+   "cimas": 3852,
+   "rutas": 728
+  },
+  {
+   "id": "galicia",
+   "titulo": "Galicia y Montes de León: Ancares, Courel y Sanabria",
+   "version": "2026-12-21",
+   "bbox": {
+    "sur": 41.8,
+    "oeste": -9.3,
+    "norte": 43.8,
+    "este": -6.3
+   },
+   "bytes": 7282537,
+   "cimas": 4508,
+   "rutas": 482
+  },
+  {
+   "id": "mallorca",
+   "titulo": "Mallorca: Serra de Tramuntana",
+   "version": "2026-12-21",
+   "bbox": {
+    "sur": 39.2,
+    "oeste": 2.3,
+    "norte": 39.95,
+    "este": 3.5
+   },
+   "bytes": 2068751,
+   "cimas": 646,
+   "rutas": 74
+  },
+  {
+   "id": "tenerife",
+   "titulo": "Tenerife: Teide y Anaga",
+   "version": "2026-12-21",
+   "bbox": {
+    "sur": 27.95,
+    "oeste": -16.95,
+    "norte": 28.6,
+    "este": -16.1
+   },
+   "bytes": 2069697,
+   "cimas": 446,
+   "rutas": 185
+  }
+ ]
+}
